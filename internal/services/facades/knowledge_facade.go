@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/ai/knowledge"
+	"github.com/vertikon/mcp-campaign-planner/internal/ai/knowledge"
 )
 
 // KnowledgeFacade provides a simplified interface for knowledge operations

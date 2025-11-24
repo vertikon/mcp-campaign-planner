@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/internal/state/events"
-	"github.com/vertikon/mcp-hulk/internal/state/store"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-campaign-planner/internal/state/events"
+	"github.com/vertikon/mcp-campaign-planner/internal/state/store"
+	"github.com/vertikon/mcp-campaign-planner/pkg/logger"
 	"go.uber.org/zap"
 )
 

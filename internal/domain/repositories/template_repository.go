@@ -4,7 +4,7 @@ package repositories
 import (
 	"context"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
+	"github.com/vertikon/mcp-campaign-planner/internal/domain/entities"
 )
 
 // TemplateRepository defines the interface for Template persistence

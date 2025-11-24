@@ -8,7 +8,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/vertikon/mcp-hulk/tools/generators"
+	"github.com/vertikon/mcp-campaign-planner/tools/generators"
 )
 
 func main() {

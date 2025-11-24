@@ -4,10 +4,10 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/repositories"
-	"github.com/vertikon/mcp-hulk/internal/mcp/generators"
-	"github.com/vertikon/mcp-hulk/internal/mcp/validators"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-campaign-planner/internal/domain/repositories"
+	"github.com/vertikon/mcp-campaign-planner/internal/mcp/generators"
+	"github.com/vertikon/mcp-campaign-planner/internal/mcp/validators"
+	"github.com/vertikon/mcp-campaign-planner/pkg/logger"
 	"go.uber.org/zap"
 )
 
